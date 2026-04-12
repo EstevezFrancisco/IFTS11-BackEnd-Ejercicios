@@ -1,0 +1,12 @@
+{
+  "name": "ifts11-backend-funcionescallbackarrays",
+  "version": "1.0.0",
+  "description": "Ejercicios para BackEnd del IFTS11, sobre funciones, callback y arrays en JavaScript",
+  "license": "MIT",
+  "author": "Francisco Estevez",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
