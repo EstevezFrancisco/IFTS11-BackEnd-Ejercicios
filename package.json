@@ -1,7 +1,7 @@
 {
-  "name": "ifts11-backend-funcionescallbackarrays",
+  "name": "ifts11-backend-ejercicios",
   "version": "1.0.0",
-  "description": "Ejercicios para BackEnd del IFTS11, sobre funciones, callback y arrays en JavaScript",
+  "description": "Ejercicios para BackEnd del IFTS11, 2026",
   "license": "MIT",
   "author": "Francisco Estevez",
   "type": "commonjs",
